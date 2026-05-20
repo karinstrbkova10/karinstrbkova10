@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tenis na Svete | Slovenští Tenieti</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f4f4;
+        }
+        
+        /* Header */
+        header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+        
+        /* Navigation */
+        nav {
+            background-color: #0d47a1;
+            padding: 1rem;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 1.5rem;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        nav a:hover {
+            color: #ffeb3b;
+        }
+        
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        
+        /* Section */
+        section {
+            background-color: white;
+            margin: 2rem 0;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        
+        section h2 {
+            color: #1e3c72;
+            margin-bottom: 1.5rem;
+            font-size: 2rem;
+            border-bottom: 3px solid #2a5298;
+            padding-bottom: 0.5rem;
+        }
+        
+        section h3 {
+            color: #2a5298;
+            margin-top: 1.5rem;
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+        
+        /* Players Grid */
+        .players-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .player-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        
+        .player-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        .player-card h3 {
+            color: white;
+            margin-bottom: 0.5rem;
+        }
+        
+        .player-card p {
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+        
+        .achievement {
+            background-color: #ffeb3b;
+            color: #333;
+            padding: 0.5rem;
+            margin-top: 1rem;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+        
+        /* World Tennis Info */
+        .info-box {
+            background-color: #e3f2fd;
+            border-left: 4px solid #2a5298;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            border-radius: 4px;
+        }
+        
+        .info-box h4 {
+            color: #1e3c72;
+            margin-bottom: 0.5rem;
+        }
+        
+        /* Grand Slams */
+        .grand-slams {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+        
+        .slam-card {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            text-align: center;
+        }
+        
+        .slam-card h4 {
+            color: white;
+            margin-bottom: 0.5rem;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: #1e3c72;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 2rem;
+        }
+        
+        footer p {
+            margin: 0.5rem 0;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 1.8rem;
+            }
+            
+            nav a {
+                display: block;
+                margin: 0.5rem 0;
+            }
+            
+            nav {
+                padding: 0.5rem;
+            }
+            
+            section {
+                padding: 1.5rem;
+                margin: 1rem 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <h1>🎾 Svet Tenisu</h1>
+        <p>Poznaním historiu, turnaje a najslávnejších hráčov</p>
+    </header>
+    
+    <!-- Navigation -->
+    <nav>
+        <a href="#svet">Tenis na Svete</a>
+        <a href="#slovenskí">Slovenskí Hráči</a>
+        <a href="#grandslamy">Grand Slamy</a>
+    </nav>
+    
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Tenis na Svete -->
+        <section id="svet">
+            <h2>🌍 Tenis na Celom Svete</h2>
+            
+            <h3>História Tenisu</h3>
+            <p>Tenis je jeden z najstarších a najpopulárnejších športov na svete. Jeho koreňmi siaha do stredovekých hier, ktoré sa hrali v Južnej Francúzsku. Moderný tenis však vznikol v 19. storočí v Anglicku, kde bol patentovaný v roku 1874.</p>
+            
+            <div class="info-box">
+                <h4>📊 Zaujímavosti o Tenise</h4>
+                <p>• Tenis sa hrá v takmer každej krajine sveta<br>
+                • Je populárny ako medzi profesionálmi, tak aj amérmi<br>
+                • Mužskí i ženský tenis majú rovnaký status<br>
+                • ATP a WTA sú hlavné profesionálne organizácie</p>
+            </div>
+            
+            <h3>Najväčšie Tenisové Turnaje na Svete</h3>
+            <p>V profesionálnom tenise existuje niekoľko najdôležitejších turnajov, ktoré sledujú milióny fanúšikov po celom svete:</p>
+            
+            <div class="grand-slams">
+                <div class="slam-card">
+                    <h4>Australian Open</h4>
+                    <p>Melbourne, Austrália<br>Január<br>Tvrdý povrch</p>
+                </div>
+                <div class="slam-card">
+                    <h4>Roland Garros</h4>
+                    <p>Paríž, Francúzsko<br>Máj - Jún<br>Antuka</p>
+                </div>
+                <div class="slam-card">
+                    <h4>Wimbledon</h4>
+                    <p>Londýn, Anglicko<br>Jún - Júl<br>Tráva</p>
+                </div>
+                <div class="slam-card">
+                    <h4>US Open</h4>
+                    <p>New York, USA<br>August - September<br>Tvrdý povrch</p>
+                </div>
+            </div>
+            
+            <h3>Svetové Rangliste</h3>
+            <p>ATP (Association of Tennis Professionals) a WTA (Women's Tennis Association) zverejňujú týždenné rebríčky hráčov. Títo hráči patria medzi najlepších na svete a zarobujú milióny dolárov na turnajoch.</p>
+            
+            <div class="info-box">
+                <h4>💰 Nájomy Turnajov</h4>
+                <p>• Grand Slamy ponúkajú najvyššie ceny<br>
+                • Šampióni Grand Slamov získavajú milióny dolárov<br>
+                • Bodový systém je závislý od výkonu<br>
+                • Najlepší hráči hrávajú až 20 turnajov ročne</p>
+            </div>
+        </section>
+        
+        <!-- Slovenskí Tenieti -->
+        <section id="slovenskí">
+            <h2>🇸🇰 Najznámejší Slovenskí Tenieti</h2>
+            <p>Slovensko má bohatú históriu vynikajúcich tenistov, ktorí dosahovali veľké úspechy na medzinárodnej scéne.</p>
+            
+            <div class="players-grid">
+                <!-- Dominika Cibulková -->
+                <div class="player-card">
+                    <h3>Dominika Cibulková</h3>
+                    <p><strong>Generácia:</strong> 1989 - Súčasnosť</p>
+                    <p>Jedna z najúspešnejších slovenských tenistiek všetkých čias. Dosiahla finále Australian Open v roku 2014.</p>
+                    <div class="achievement">
+                        🏆 Finále Grand Slamu (Australian Open 2014)
+                    </div>
+                </div>
+                
+                <!-- Daniela Hantuchová -->
+                <div class="player-card">
+                    <h3>Daniela Hantuchová</h3>
+                    <p><strong>Generácia:</strong> 1983 - Dnes</p>
+                    <p>Legenda slovenského tenisu. Dosiahla pozíciu na 5. mieste svetového rebríčka WTA. Vyhrala 12 WTA turnajov.</p>
+                    <div class="achievement">
+                        🏆 Svetové Top 5 Rebríčka, 12 WTA Titlov
+                    </div>
+                </div>
+                
+                <!-- Alexander Slafka -->
+                <div class="player-card">
+                    <h3>Alexander Slafka</h3>
+                    <p><strong>Generácia:</strong> 1970 - 2000s</p>
+                    <p>Známy slovenský tenista, ktorý bol blízko prebojovaniu sa na ATP turnajoch. Predstavoval Slovensko na medzinárodnej scéne.</p>
+                    <div class="achievement">
+                        🏆 Reprezentant Slovenska v ATP
+                    </div>
+                </div>
+                
+                <!-- Magdaléna Rybáriková -->
+                <div class="player-card">
+                    <h3>Magdaléna Rybáriková</h3>
+                    <p><strong>Generácia:</strong> 1989 - Dnes</p>
+                    <p>Špecialista na trávu, ktorá dosahovala špičkové výsledky na Wimbledone. Vyhrala viacero WTA turnajov.</p>
+                    <div class="achievement">
+                        🏆 Wimbledon Semifinálne (2016), 5 WTA Titlov
+                    </div>
+                </div>
+                
+                <!-- Karol Kučera -->
+                <div class="player-card">
+                    <h3>Karol Kučera</h3>
+                    <p><strong>Generácia:</strong> 1974 - 2000s</p>
+                    <p>Pokladaný za jedného z najlepších mužských tenistov zo Slovenska. Dosahoval pozície v TOP 100 ATP rebríčka.</p>
+                    <div class="achievement">
+                        🏆 ATP Turnaje, TOP 100 Rebríčka
+                    </div>
+                </div>
+                
+                <!-- Jozef Kovalik -->
+                <div class="player-card">
+                    <h3>Jozef Kovalik</h3>
+                    <p><strong>Generácia:</strong> 1996 - Dnes</p>
+                    <p>Moderný slovenský tenista, ktorý reprezentuje Slovensko na medzinárodných turnajoch a pracuje na zlepšovaní svojho rebríčka.</p>
+                    <div class="achievement">
+                        🏆 Aktívny Reprezentant ATP Turnajov
+                    </div>
+                </div>
+            </div>
+            
+            <h3>Príspevok Slovenska k Svetovému Tenisu</h3>
+            <div class="info-box">
+                <h4>📈 Slovenské Úspechy</h4>
+                <p>• Slovensko produkuje kvalitných tenistov aj tenis po generáciách<br>
+                • Vysoká úroveň tenisu na základných školách<br>
+                • Medzinárodné teniové turnaje sa konajú na Slovensku<br>
+                • Slovenská tenisová federácia je aktívna v rozvoji mladej generácie<br>
+                • Reprezentácia Slovenska v Davis Cupe a Billie Jean King Cupe</p>
+            </div>
+        </section>
+        
+        <!-- Grand Slamy -->
+        <section id="grandslamy">
+            <h2>🏆 Grand Slam Turnaje - Podrobnosti</h2>
+            
+            <h3>Charakteristika Grand Slamov</h3>
+            <p>Grand Slam turnaje sú štyri najdôležitejšie tenisové podujatia na svete, ktoré sa konajú ročne v rôznych krajinách. Každý z nich má unikátne charakteristiky a hracia plocha.</p>
+            
+            <h3>Povrchy a Podmienky</h3>
+            <div class="info-box">
+                <h4>🎾 Rôzne Povrchy</h4>
+                <p><strong>Tvrdý Povrch:</strong> Australian Open a US Open - rýchla hra, vysoké odskoky<br>
+                <strong>Antuka:</strong> Roland Garros - pomalá hra, dlhé výmeny<br>
+                <strong>Tráva:</strong> Wimbledon - veľmi rýchla hra, nízke odskoky</p>
+            </div>
+            
+            <h3>Najväčší Šampióni Všetkých Čias</h3>
+            <div class="info-box">
+                <h4>👑 Legenda Tenisu</h4>
+                <p><strong>Roger Federer:</strong> 20 Grand Slam titlov<br>
+                <strong>Rafael Nadal:</strong> 14 Grand Slam titlov<br>
+                <strong>Novak Djoković:</strong> 24 Grand Slam titlov<br>
+                <strong>Serena Williams:</strong> 23 Grand Slam titlov<br>
+                <strong>Margaret Court:</strong> 24 Grand Slam titlov</p>
+            </div>
+        </section>
+    </div>
+    
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Svet Tenisu - Všetky práva vyhradené</p>
+        <p>Vytvorené s ❤️ pre všetkých milovníkov tenisu</p>
+        <p>Aktualizovaná stránka: Máj 2026</p>
+    </footer>
+</body>
+</html>
